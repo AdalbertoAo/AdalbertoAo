@@ -1,20 +1,87 @@
+<div align="center">
+
 # Adalberto Silvestre
 
-**Full-Stack Developer** · React, Next.js, TypeScript, Node.js, Python, Docker & AI  
-📍 Luanda, Angola · [LinkedIn](https://www.linkedin.com/in/adalberto-silvestre) · [Email](mailto:4dalbertosil@gmail.com)
+**Full-Stack Developer** · React, Next.js, TypeScript, Node.js, Python, Docker & AI
 
-Desenvolvedor Full-Stack focado em aplicações web escaláveis, arquitetura em camadas e fundamentos de engenharia de software. Atualmente no **Common Core da 42 Luanda** (nível 2.58, 13%), com experiência prévia em produtos web, APIs REST, SEO técnico e mentoria.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adalberto-silvestre)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:4dalbertosil@gmail.com)
+[![42 Luanda](https://img.shields.io/badge/42%20Luanda-Level%202.58%20(13%25)-000000?style=for-the-badge&logo=42&logoColor=white)](#42-luanda-common-core)
 
-## Stack Principal
-- **Front-End:** React.js, Next.js, TypeScript, Tailwind CSS
-- **Back-End & Dados:** Node.js, NestJS, Express, Python, PostgreSQL, Supabase, REST APIs
-- **Fundamentos & Sistemas:** C (`libft`, `ft_printf`, `get_next_line`, `push_swap`), Linux, Docker, Git/GitHub Actions
-- **Qualidade & IA:** Jest, Vitest, `unittest`, integração de LLMs e agentes
+📍 Luanda, Angola · 🌐 PT (Nativo) · EN (Intermediário)
 
-## Destaques
-- **Focus Track** — Planeamento de estudos (Next.js, React, TS, Tailwind, API REST em Python sem framework, Supabase, OAuth Google Calendar).
-- **42 Luanda (Common Core)** — `push_swap`, `get_next_line` (bonus), `ft_printf` (bonus), `libft`, Python Modules 00–02; `Born2beroot` em curso.
+</div>
 
-## Como Avaliar Meu Código
-- Repositórios fixados incluem instruções de execução, variáveis de exemplo e testes automatizados quando aplicável.
-- Projetos de clientes/freelance com restrição de NDA ficam privados; resumos de arquitetura estão disponíveis mediante conversa.
+---
+
+## Sobre Mim
+
+Desenvolvedor Full-Stack focado em aplicações web escaláveis, arquitetura em camadas, testes automatizados e fundamentos de engenharia de software. Atualmente no **Common Core da 42 Luanda**, combinando prática de produto, APIs REST, SEO técnico e mentoria.
+
+## Stack & Ferramentas
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,nestjs,express,python,postgres,supabase,mysql,sqlite,c,cpp,linux,docker,git,github,vercel,figma,vscode,vim&perline=8" alt="Tech Stack" />
+  </a>
+</p>
+
+<details>
+<summary>Ver detalhes por camada (arquitetura, testes e IA)</summary>
+
+- **Arquitetura & Integrações:** Camadas (domínio, casos de uso, infraestrutura), REST APIs, OAuth, Supabase Auth, Google Calendar API.
+- **Testes:** `Jest`, `Vitest`, `unittest`.
+- **IA:** Integração de LLMs, agentes de IA, prompt engineering.
+
+</details>
+
+## Projetos em Destaque
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AdalbertoAo/FocusTrack">FocusTrack</a></h3>
+      <p>Aplicação Full-Stack de planeamento de estudos com dashboard diário, calendário semanal, Pomodoro e métricas de progresso.</p>
+      <p><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Python</code> <code>Supabase</code> <code>OAuth</code></p>
+      <a href="https://github.com/AdalbertoAo/FocusTrack"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Repo FocusTrack" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AdalbertoAo/portfolio-dev">Portfolio Dev</a></h3>
+      <p>Meu portfólio pessoal como desenvolvedor, com tema dark minimalista, animações e showcase interativo de projetos.</p>
+      <p><code>React</code> <code>Vite</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+      <a href="https://github.com/AdalbertoAo/portfolio-dev"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Repo Portfolio Dev" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AdalbertoAo/portfolio-designer-2.0">Portfolio Designer 2.0</a></h3>
+      <p>Vitrine dos meus trabalhos de design gráfico, identidade visual e UX/UI, unindo direção criativa e desenvolvimento front-end.</p>
+      <p><code>UI/UX</code> <code>Branding</code> <code>Front-End</code></p>
+      <a href="https://github.com/AdalbertoAo/portfolio-designer-2.0"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Repo Portfolio Designer" /></a>
+      <a href="https://design.adalbertosilvestre.me"><img src="https://img.shields.io/badge/Live-0A66C2?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AdalbertoAo/projecto-final-c">Projecto Final C</a></h3>
+      <p>Projeto final em C consolidando fundamentos de programação imperativa, lógica, manipulação de dados e gestão de memória.</p>
+      <p><code>C</code> <code>Algoritmos</code> <code>Memória</code></p>
+      <a href="https://github.com/AdalbertoAo/projecto-final-c"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Repo Projecto Final C" /></a>
+    </td>
+  </tr>
+</table>
+
+## 42 Luanda — Common Core
+
+- **Progresso:** Nível **2.58** · **13%** concluído · `Born2beroot` em curso.
+- **Projetos validados:** `Libft`, `ft_printf` (bónus), `push_swap`, `get_next_line` (bónus), `Python Modules 00–02`.
+- **Norma de repos:** Código de clientes/freelance sob NDA fica privado; projetos públicos trazem instruções e testes quando aplicável.
+
+## Métricas & Atividade
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AdalbertoAo&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdalbertoAo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AdalbertoAo&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+</p>
