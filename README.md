@@ -1,42 +1,20 @@
-----------------------------------------------------------------------------
+# Adalberto Silvestre
 
-# Welcome!
+**Full-Stack Developer** · React, Next.js, TypeScript, Node.js, Python, Docker & AI  
+📍 Luanda, Angola · [LinkedIn](https://www.linkedin.com/in/adalberto-silvestre) · [Email](mailto:4dalbertosil@gmail.com)
 
-## I'm (Adalberto Silvestre)!
+Desenvolvedor Full-Stack focado em aplicações web escaláveis, arquitetura em camadas e fundamentos de engenharia de software. Atualmente no **Common Core da 42 Luanda** (nível 2.58, 13%), com experiência prévia em produtos web, APIs REST, SEO técnico e mentoria.
 
-:computer: I'm Front-End Developer!
-:books: I’m currently learning everything.
+## Stack Principal
+- **Front-End:** React.js, Next.js, TypeScript, Tailwind CSS
+- **Back-End & Dados:** Node.js, NestJS, Express, Python, PostgreSQL, Supabase, REST APIs
+- **Fundamentos & Sistemas:** C (`libft`, `ft_printf`, `get_next_line`, `push_swap`), Linux, Docker, Git/GitHub Actions
+- **Qualidade & IA:** Jest, Vitest, `unittest`, integração de LLMs e agentes
 
-##Sobre mim
-Também amo café, ouvir todo tipo de música e estou disponível para conexões e trocas de ideias!
+## Destaques
+- **Focus Track** — Planeamento de estudos (Next.js, React, TS, Tailwind, API REST em Python sem framework, Supabase, OAuth Google Calendar).
+- **42 Luanda (Common Core)** — `push_swap`, `get_next_line` (bonus), `ft_printf` (bonus), `libft`, Python Modules 00–02; `Born2beroot` em curso.
 
-📌 [Meu portifólio](https://projecto-discover-rocketseat.vercel.app/)
-
-<div align="center">
-
- <div>
-   <img height="200px" width="400px" src="https://github-readme-stats.vercel.app/api?username=AdalbertoAo&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=66cc00&icon_color=66cc00&text_color=c9d1d9&bg_color=0d1117"/>
-   <img height="200px" width="400px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdalbertoAo&layout=compact&langs_count=7&hide_border=true&title_color=fff&icon_color=66cc00&text_color=fff&bg_color=0d1117"/>
- </div>
- 
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" width="52" alt="html5 logo" />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" width="52" alt="css3 logo" />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" width="52" alt="javascript logo" />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" width="52" alt="git logo" />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" height="40" width="52" alt="react logo" />
-
- ### Minhas redes
- 
- <a href="https://linkedin.com/in/adalberto-silvestre">
-   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
- </a>
-
- <a href="https://instagram.com/adalberto_sil_oficial">
-   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
- </a>
- 
- <a href="https://github.com/AdalbertoAo">
-   <img src="https://img.shields.io/badge/Github-000?style=for-the-badge&logo=Github&logoColor=white" />
- </a>
- 
-</div>
+## Como Avaliar Meu Código
+- Repositórios fixados incluem instruções de execução, variáveis de exemplo e testes automatizados quando aplicável.
+- Projetos de clientes/freelance com restrição de NDA ficam privados; resumos de arquitetura estão disponíveis mediante conversa.
